@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <title>لوحة التحكم</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-main">
+
+    <div class="sidebar">
+        <h2>🏥 النظام</h2>
+
+        <button onclick="showPage('add')">➕ إضافة مريض</button>
+        <button onclick="showPage('patients')">📋 كل المرضى</button>
+        <button onclick="showPage('search')">🔍 البحث</button>
+
+    </div>
+
+    <div class="main">
+
+        <div id="add" class="page">
+            <h2>إضافة مريض</h2>
+
+            <div class="form-box">
+                <input id="name" placeholder="اسم المريض">
+                <input id="age" placeholder="العمر">
+                <input id="condition" placeholder="الحالة">
+                <input id="nid" placeholder="الرقم القومي">
+
+                <input type="file" onchange="uploadTemp(event)">
+                <button onclick="addPatient()">حفظ</button>
+            </div>
+        </div>
+
+        <div id="patients" class="page"></div>
+
+        <div id="search" class="page">
+            <h2>البحث بالرقم القومي</h2>
+
+            <input id="searchNid" placeholder="ادخل الرقم القومي">
+            <button onclick="searchByNID()">بحث</button>
+
+            <div id="result"></div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+    <script>showPage('add');</script>
+
+</body>
+
+</html>

@@ -1,0 +1,243 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', Arial;
+    direction: rtl;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== خلفيات ===== */
+.bg-main {
+    background: linear-gradient(135deg, #0f172a, #1e40af);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.bg-login {
+    background: linear-gradient(135deg, #020617, #1e3a8a);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bg-user {
+    background: linear-gradient(135deg, #1e3a8a, #0f172a);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ===== العنوان ===== */
+.big-title {
+    font-size: 48px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+/* ===== الصفحة الرئيسية ===== */
+.role-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.role-card {
+    width: 240px;
+    height: 240px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 28px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.role-card:hover {
+    transform: scale(1.1);
+    background: #3b82f6;
+}
+
+/* ===== LOGIN ===== */
+.login-box {
+    width: 100%;
+    max-width: 400px;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.login-box h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 260px;
+    height: 100%;
+    background: #020617;
+    padding: 20px;
+}
+
+.sidebar button {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+/* ===== MAIN ===== */
+.main {
+    margin-right: 270px;
+    padding: 40px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* ===== الصفحات ===== */
+.page {
+    display: none;
+}
+
+/* ===== فورم ===== */
+.form-box {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    padding: 30px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 450px;
+    margin: auto;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.form-center {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ===== INPUTS ===== */
+input {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background: #3b82f6;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2563eb;
+    transform: scale(1.05);
+}
+
+/* ===== المرضى ===== */
+#patients {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* ===== card ===== */
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* ===== PROFILE ===== */
+.profile-container {
+    max-width: 800px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.big-card {
+    padding: 40px;
+    font-size: 20px;
+}
+
+/* ===== MOBILE ===== */
+@media(max-width:768px) {
+
+    .sidebar {
+        display: none;
+    }
+
+    .main {
+        margin: 0;
+        padding: 20px;
+    }
+
+    .role-card {
+        width: 90%;
+        height: 150px;
+    }
+
+}
+
+/* ===== مركز فورم البحث ===== */
+#search {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 60vh;
+}
+
+#search input {
+    max-width: 400px;
+    text-align: center;
+    font-size: 18px;
+}
+
+#search button {
+    max-width: 400px;
+}
